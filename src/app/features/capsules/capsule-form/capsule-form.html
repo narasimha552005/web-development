@@ -1,0 +1,22 @@
+<h3>Create Future Capsule</h3>
+
+<form [formGroup]="form" (ngSubmit)="save()">
+  
+  <input formControlName="title" placeholder="Title">
+
+  <textarea
+    formControlName="message"
+    placeholder="Message for your future self">
+  </textarea>
+
+  <input type="date" formControlName="unlockDate">
+
+  <select formControlName="mood">
+    <option value="happy">Happy</option>
+    <option value="sad">Sad</option>
+    <option value="motivated">Motivated</option>
+  </select>
+
+  <button type="submit">Save Capsule</button>
+
+</form>

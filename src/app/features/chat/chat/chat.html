@@ -1,0 +1,25 @@
+<h2>Future AI Chat</h2>
+
+<div class="chat-container">
+
+  <div *ngIf="memory.getHistory().length === 0" class="start-msg">
+    Type something to start a conversation 👇
+  </div>
+
+  <div *ngFor="let msg of memory.getHistory()"
+       [ngClass]="msg.role === 'user' ? 'user-msg' : 'ai-msg'">
+
+    {{ msg.text }}
+
+  </div>
+
+</div>
+
+<div class="input-area">
+  <input
+    [(ngModel)]="message"
+    (keydown.enter)="send()"
+    placeholder="Type your message..."
+  >
+  <button (click)="send()">Send</button>
+</div>

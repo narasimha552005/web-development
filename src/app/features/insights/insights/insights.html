@@ -1,0 +1,45 @@
+<h2>Emotional Insights</h2>
+
+<div class="insight-grid">
+
+  <div class="card happy">
+    😊 Happy
+    <h3>{{stats.happy}}</h3>
+  </div>
+
+  <div class="card sad">
+    😔 Sad
+    <h3>{{stats.sad}}</h3>
+  </div>
+
+  <div class="card motivated">
+    💪 Motivated
+    <h3>{{stats.motivated}}</h3>
+  </div>
+
+</div>
+
+<div class="summary">
+  <p><strong>Total Capsules:</strong>
+    {{capsules.length}}
+  </p>
+</div>
+
+<div class="advice">
+  {{advice}}
+</div>
+
+<hr>
+
+<h3>Your Capsules Overview</h3>
+
+<div *ngFor="let c of capsules"
+     class="capsule-preview"
+     [ngClass]="isFinished(c) ? 'finished' : 'upcoming'">
+
+  <h4>{{c.title}}</h4>
+  <p>{{c.message}}</p>
+  <p><strong>Unlock Date:</strong> {{c.unlockDate}}</p>
+  <p><strong>Mood:</strong> {{c.mood}}</p>
+
+</div>

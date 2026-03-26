@@ -1,0 +1,9 @@
+<h2>Capsules</h2>
+
+<app-capsule-form (capsuleAdded)="refresh()"></app-capsule-form>
+
+<app-capsule-card
+  *ngFor="let c of capsules"
+  [capsule]="c"
+  (remove)="remove($event)">
+</app-capsule-card>

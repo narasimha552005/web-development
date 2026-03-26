@@ -1,0 +1,63 @@
+.home-container{
+  text-align:center;
+  padding:40px 20px;
+}
+
+.hero{
+  margin-bottom:50px;
+}
+
+.hero h1{
+  font-size:40px;
+  margin-bottom:15px;
+}
+
+.tagline{
+  font-size:18px;
+  opacity:0.85;
+  margin-bottom:25px;
+}
+
+.cta-buttons{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+.btn-primary{
+  background:#00d4ff;
+  padding:10px 20px;
+  border-radius:8px;
+  text-decoration:none;
+  color:black;
+  font-weight:bold;
+}
+
+.btn-secondary{
+  background:#34495e;
+  padding:10px 20px;
+  border-radius:8px;
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+}
+
+.features{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.feature-card{
+  background:#1f2f38;
+  padding:20px;
+  border-radius:12px;
+  width:250px;
+  box-shadow:0 0 12px rgba(0,212,255,0.3);
+  transition:0.3s;
+}
+
+.feature-card:hover{
+  transform:translateY(-5px);
+}
